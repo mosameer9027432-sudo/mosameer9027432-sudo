@@ -43,17 +43,7 @@ Tools
 
 I am currently working on improving my development skills through practical projects.
 
-More projects coming soon!
-
----
-
-📊 GitHub Statistics
-
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=mosameer9027432-sudo&show_icons=true&theme=tokyonight)
-
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=mosameer9027432-sudo&layout=compact&theme=tokyonight)
-
----
+More projects coming soon
 
 🤝 Connect With Me
 
