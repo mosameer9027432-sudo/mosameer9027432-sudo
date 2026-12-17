@@ -1,2 +1,2 @@
-# Mohammad-Sameer-
-My developer profile 
+Mohammad Sameer 
+My Developer Profile 
