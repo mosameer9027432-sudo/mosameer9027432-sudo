@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="banner.jpg" width="100%" alt="Mohammad Sameer - Backend Developer">
+  <img src="banner.jpg" width="100%" alt="Mohammad Sameer">
 </p>
-
----
 Hi, I'm Mohammad Sameer 👋
 
 Backend Developer | BCA Student | Technology Enthusiast
