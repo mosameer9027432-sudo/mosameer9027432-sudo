@@ -17,6 +17,13 @@ I am a BCA student passionate about software development and backend engineering
 ---
 
 🛠️ Technical Skills
+## Technical Skills
+
+- **Programming:** C, C++, JavaScript
+- **Frontend:** HTML, CSS
+- **Backend:** Node.js (Learning)
+- **Database:** SQL (Learning)
+- **Tools:** Git, GitHub, VS Code
 
 Programming Languages
 
