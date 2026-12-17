@@ -63,3 +63,23 @@ More projects coming soon
 ---
 
 ⭐ Thanks for visiting my GitHub profile!
+## My Projects
+
+### 1. First HTML Web Page
+A beginner-level HTML project to practice the structure of a web page.
+
+**Technologies:** HTML
+
+[View Repository](https://github.com/mosameer9027432-sudo/practice_get)
+
+### 2. Git and GitHub Practice
+A repository created to learn version control, commits and repository management.
+
+**Technologies:** Git, GitHub, HTML
+
+[View Repository](https://github.com/mosameer9027432-sudo/First_Repository)
+
+## Currently Learning
+- Node.js
+- Backend Development
+- SQL
